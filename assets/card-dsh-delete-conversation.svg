@@ -13,8 +13,8 @@
       <rect x="252" y="8" width="76" height="20" fill="#e8dcc0" opacity="0.85" transform="rotate(-3 290 18)"/>
       <g transform="rotate(-2 90 48)"><rect x="42" y="34" width="96" height="28" fill="#ff5a26"/><text x="90" y="53" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="700" fill="#14110d">插件工具</text></g>
       <text x="42" y="102" font-family="ui-monospace,Menlo,monospace" font-size="25" font-weight="700" fill="#f4efe6">dsh-delete-conversation</text>
-      <text x="42" y="132" font-family="Inter,system-ui,sans-serif" font-size="19" fill="#cfc4ae">彻底删除会话及相关文件</text>
-      <text x="42" y="158" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#a89a83">两阶段确认 · 路径白名单 · 安全校验  ·  JavaScript</text>
+      <text x="42" y="132" font-family="Inter,system-ui,sans-serif" font-size="17" fill="#cfc4ae">Safely delete DSH conversations for real — session lo…</text>
+      <text x="42" y="158" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#a89a83">JavaScript  ·  ★ 0  ·  更新 2026-12-22</text>
     </g>
   </g>
 </svg>
