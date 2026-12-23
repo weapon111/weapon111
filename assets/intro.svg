@@ -1,11 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="264" viewBox="0 0 900 264" role="img" aria-label="自我介绍">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="自我介绍">
   <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f4efe6" stroke-opacity="0.05"/></pattern></defs>
-  <rect width="900" height="264" fill="#14110d"/>
-  <rect width="900" height="264" fill="url(#g)"/>
-  <rect x="24" y="24" width="852" height="216" fill="#1b1712" stroke="#f4efe6" stroke-opacity="0.22" stroke-width="1.5"/>
-  <rect x="24" y="24" width="8" height="216" fill="#ff5a26"/>
-  <text x="56" y="84" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#f4efe6">把想法做成真正能跑起来的东西：给 AI Agent</text>
-  <text x="56" y="132" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#f4efe6">接上工具、给日常软件补上缺失的功能、把界面</text>
-  <text x="56" y="180" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#f4efe6">想法快速做成原型。正在探索 Agent 插件、</text>
-  <text x="56" y="228" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" fill="#f4efe6">Android 媒体与 Web UI。</text>
+  <rect width="1000" height="320" fill="#14110d"/><rect width="1000" height="320" fill="url(#g)"/>
+  <rect x="32" y="24" width="936" height="272" fill="#1b1712" stroke="#f4efe6" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="32" y="24" width="8" height="272" fill="#ff5a26"/>
+  <text x="72" y="100" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="40" fill="#f4efe6">把想法做成真正能跑起来的东西：给 AI</text>
+  <text x="72" y="156" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="40" fill="#f4efe6">Agent 接上工具、给日常软件补上缺失的</text>
+  <text x="72" y="212" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="40" fill="#f4efe6">功能、把界面想法快速做成原型。正在</text>
+  <text x="72" y="268" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="40" fill="#f4efe6">探索 Agent 插件、Android 媒体与 Web UI。</text>
 </svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="Ideas are cheap. Working prototypes are where the fun begins.">
+  <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f4efe6" stroke-opacity="0.05"/></pattern></defs>
+  <rect width="1000" height="84" fill="#14110d"/><rect width="1000" height="84" fill="url(#g)"/>
+  <text x="500" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" fill="#a89a83">Ideas are cheap. <tspan fill="#ff8a5c">Working prototypes</tspan> are where the fun begins.</text>
+</svg>
