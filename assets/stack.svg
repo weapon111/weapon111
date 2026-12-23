@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="技术栈">
+<rect width="900" height="120" fill="#14110d"/>
+<text x="42" y="38" font-family="ui-monospace,Menlo,monospace" font-size="18" fill="#ff8a5c">$ stack --tools</text>
+<g><animate attributeName="opacity" values="0;1" begin="0.2s" dur="0.5s" fill="freeze"/>
+    <rect x="42" y="56" width="138" height="36" fill="#1e1913" stroke="#ff5a26" stroke-width="1.5"/>
+    <text x="111.0" y="79" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#f4efe6">TypeScript</text></g><g><animate attributeName="opacity" values="0;1" begin="0.38s" dur="0.5s" fill="freeze"/>
+    <rect x="194" y="56" width="138" height="36" fill="#1e1913" stroke="#e8b33d" stroke-width="1.5"/>
+    <text x="263.0" y="79" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#f4efe6">JavaScript</text></g><g><animate attributeName="opacity" values="0;1" begin="0.56s" dur="0.5s" fill="freeze"/>
+    <rect x="346" y="56" width="83" height="36" fill="#1e1913" stroke="#5f8a6b" stroke-width="1.5"/>
+    <text x="387.5" y="79" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#f4efe6">React</text></g><g><animate attributeName="opacity" values="0;1" begin="0.74s" dur="0.5s" fill="freeze"/>
+    <rect x="443" y="56" width="94" height="36" fill="#1e1913" stroke="#ff8a5c" stroke-width="1.5"/>
+    <text x="490.0" y="79" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#f4efe6">Kotlin</text></g><g><animate attributeName="opacity" values="0;1" begin="0.9199999999999999s" dur="0.5s" fill="freeze"/>
+    <rect x="551" y="56" width="105" height="36" fill="#1e1913" stroke="#c96f4a" stroke-width="1.5"/>
+    <text x="603.5" y="79" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#f4efe6">Android</text></g><g><animate attributeName="opacity" values="0;1" begin="1.0999999999999999s" dur="0.5s" fill="freeze"/>
+    <rect x="670" y="56" width="72" height="36" fill="#1e1913" stroke="#a89a83" stroke-width="1.5"/>
+    <text x="706.0" y="79" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#f4efe6">Rust</text></g>
+</svg>
