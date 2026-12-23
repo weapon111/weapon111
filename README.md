@@ -1,4 +1,4 @@
-<!-- GitHub Profile README for weapon111 — warm workshop edition -->
+<!-- GitHub Profile README for weapon111 — C edition: rules underneath, spirit in the project cards -->
 
 <p align="center">
   <img src="./assets/banner.svg" alt="weapon111 — building ideas into tools" width="100%" />

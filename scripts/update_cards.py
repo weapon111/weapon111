@@ -7,9 +7,9 @@ import html, json, os, pathlib, urllib.request
 
 USER = "weapon111"
 FEATURED = [
-    ("dsh-delete-conversation", "插件工具", "#ff5a26", -1.2),
-    ("beui-demo", "移动端", "#5f8a6b", -0.6),
-    ("music-lyric-visualizer", "影音可视化", "#c96f4a", -0.8),
+    ("dsh-delete-conversation", "插件工具", "#ff5a26", -1.2, False),
+    ("beui-demo", "移动端", "#5f8a6b", -0.6, True),   # middle card: cream paper, the one lively accent
+    ("music-lyric-visualizer", "影音可视化", "#c96f4a", -0.8, False),
 ]
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -25,7 +25,11 @@ def api(path):
 
 def esc(s): return html.escape(str(s or ""), quote=True)
 
-def card(name, cat, color, rot, delay, repo):
+def card(name, cat, color, rot, delay, repo, paper=False):
+    fill = "#f4efe6" if paper else "#1e1913"
+    title_c = "#14110d" if paper else "#f4efe6"
+    desc_c = "#4a4234" if paper else "#cfc4ae"
+    meta_c = "#6d6046" if paper else "#a89a83"
     desc = (repo.get("description") or "").strip()
     if len(desc) > 54: desc = desc[:53].rstrip() + "…"
     lang = repo.get("language") or "—"
@@ -40,15 +44,15 @@ def card(name, cat, color, rot, delay, repo):
     <animate attributeName="opacity" values="0;1" begin="{delay}s" dur="0.7s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" values="0 26;0 0" begin="{delay}s" dur="0.7s" fill="freeze"/>
     <g transform="rotate({rot} 290 95)">
-      <rect x="22" y="20" width="536" height="150" fill="#1e1913" stroke="#f4efe6" stroke-opacity="0.25" stroke-width="1.5"/>
+      <rect x="22" y="20" width="536" height="150" fill="{fill}" stroke="#f4efe6" stroke-opacity="0.25" stroke-width="1.5"/>
       <rect x="22" y="20" width="536" height="150" fill="none" stroke="{color}" stroke-width="3" stroke-dasharray="536 150" stroke-dashoffset="0">
         <animate attributeName="stroke-dashoffset" values="686;0" begin="{delay+0.2}s" dur="1.1s" fill="freeze"/>
       </rect>
       <rect x="252" y="8" width="76" height="20" fill="#e8dcc0" opacity="0.85" transform="rotate(-3 290 18)"/>
       <g transform="rotate(-2 90 48)"><rect x="42" y="34" width="96" height="28" fill="{color}"/><text x="90" y="53" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="700" fill="#14110d">{esc(cat)}</text></g>
-      <text x="42" y="102" font-family="ui-monospace,Menlo,monospace" font-size="25" font-weight="700" fill="#f4efe6">{esc(name)}</text>
-      <text x="42" y="132" font-family="Inter,system-ui,sans-serif" font-size="17" fill="#cfc4ae">{esc(desc)}</text>
-      <text x="42" y="158" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#a89a83">{esc(meta)}</text>
+      <text x="42" y="102" font-family="ui-monospace,Menlo,monospace" font-size="25" font-weight="700" fill="{title_c}">{esc(name)}</text>
+      <text x="42" y="132" font-family="Inter,system-ui,sans-serif" font-size="17" fill="{desc_c}">{esc(desc)}</text>
+      <text x="42" y="158" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="{meta_c}">{esc(meta)}</text>
     </g>
   </g>
 </svg>
@@ -72,9 +76,9 @@ def stack(langs):
 
 def main():
     ASSETS.mkdir(exist_ok=True)
-    for i, (name, cat, color, rot) in enumerate(FEATURED):
+    for i, (name, cat, color, rot, paper) in enumerate(FEATURED):
         repo = api(f"/repos/{USER}/{name}")
-        (ASSETS / f"card-{name}.svg").write_text(card(name, cat, color, rot, i * 0.35, repo))
+        (ASSETS / f"card-{name}.svg").write_text(card(name, cat, color, rot, i * 0.35, repo, paper))
         print("card", name)
     repos = api(f"/users/{USER}/repos?per_page=100&type=owner")
     counts = {}
