@@ -9,14 +9,21 @@
 
 <p align="center">
   <a href="https://github.com/weapon111">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+agent+plugins+and+useful+tools;Android+%C2%B7+Web+UI+%C2%B7+Automation;Turning+curiosity+into+working+prototypes" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=FF8A5C&center=true&vCenter=true&width=760&lines=Building+agent+plugins+and+useful+tools;Android+%C2%B7+Web+UI+%C2%B7+Automation;Turning+curiosity+into+working+prototypes" alt="Typing introduction" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=weapon111&label=Profile%20views&color=4c1d95&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=weapon111&label=Profile%20views&color=FF5A26&style=flat" alt="Profile views" />
   <a href="https://github.com/weapon111?tab=followers">
-    <img src="https://img.shields.io/github/followers/weapon111?label=Followers&style=flat&color=0284c7" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/weapon111?label=Followers&style=flat&color=14110D" alt="GitHub followers" />
+  </a>
+</p>
+
+
+<p align="center">
+  <a href="https://muse.ai/s/github-zhu-ye-zhan-shi-ye-qxa73xmafxnxesc/c3KO538xd2KDg--xAHEuJjM4CBZ2SDgPZUZCR1Gl8mc">
+    <img src="https://img.shields.io/badge/%E2%96%B6_%E6%89%93%E5%BC%80%E4%BA%92%E5%8A%A8%E5%B1%95%E7%A4%BA%E9%A1%B5-FF5A26?style=for-the-badge" alt="打开互动展示页" />
   </a>
 </p>
 
@@ -66,12 +73,12 @@ currently: exploring agents, interfaces, and automation
 ## 📊 GitHub in numbers
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=weapon111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1026&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=weapon111&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1026&title_color=38bdf8&text_color=cbd5e1" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=weapon111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=14110d&title_color=ff8a5c&icon_color=ff5a26&text_color=f4efe6" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=weapon111&layout=compact&theme=tokyonight&hide_border=true&bg_color=14110d&title_color=ff8a5c&text_color=f4efe6" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=weapon111&theme=tokyonight&hide_border=true&background=0b1026&ring=818cf8&fire=e879f9&currStreakLabel=38bdf8" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=weapon111&theme=tokyonight&hide_border=true&background=14110d&ring=ff5a26&fire=e8b33d&currStreakLabel=ff8a5c" alt="GitHub contribution streak" />
 </p>
 
 ## 🐍 Contribution snake

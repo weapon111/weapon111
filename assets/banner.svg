@@ -1,47 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="weapon111 - building ideas into tools">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1026"/>
-      <stop offset="0.55" stop-color="#172554"/>
-      <stop offset="1" stop-color="#4c1d95"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="0.55" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#e879f9"/>
-    </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.055"/>
+      <path d="M36 0H0V36" fill="none" stroke="#f4efe6" stroke-opacity="0.05"/>
     </pattern>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="18" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <clipPath id="win"><rect x="64" y="54" width="1072" height="252" rx="10"/></clipPath>
   </defs>
-
-  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
-  <circle cx="1040" cy="40" r="190" fill="#7c3aed" opacity="0.28" filter="url(#glow)"/>
-  <circle cx="90" cy="360" r="170" fill="#0284c7" opacity="0.24" filter="url(#glow)"/>
-
-  <!-- terminal window -->
-  <rect x="64" y="54" width="1072" height="252" rx="22" fill="#020617" fill-opacity="0.58" stroke="#ffffff" stroke-opacity="0.16"/>
-  <circle cx="104" cy="92" r="8" fill="#fb7185"/>
-  <circle cx="132" cy="92" r="8" fill="#fbbf24"/>
-  <circle cx="160" cy="92" r="8" fill="#34d399"/>
-  <text x="196" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#94a3b8">weapon111@github: ~/profile</text>
-
-  <text x="104" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#7dd3fc">$ whoami</text>
-  <text x="104" y="226" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="64" font-weight="800" fill="#f8fafc">Hi, I'm <tspan fill="url(#accent)">weapon111</tspan></text>
-  <text x="106" y="272" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="25" fill="#cbd5e1">Building agent plugins, Android apps &amp; web experiments</text>
-  <rect x="104" y="286" width="13" height="24" fill="#38bdf8">
+  <rect width="1200" height="360" fill="#14110d"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <rect x="0" y="0" width="14" height="360" fill="#ff5a26"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#8a7f6d">
+    <text x="1078" y="44" transform="rotate(90 1078 44)"></text>
+  </g>
+  <rect x="64" y="54" width="1072" height="252" rx="10" fill="#1b1712" stroke="#f4efe6" stroke-opacity="0.22" stroke-width="1.5"/>
+  <g clip-path="url(#win)">
+    <rect x="64" y="54" width="1072" height="2" fill="#ff5a26" opacity="0.3">
+      <animate attributeName="y" values="54;304;54" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.3;0" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <circle cx="104" cy="92" r="8" fill="#ff5a26"/>
+  <circle cx="132" cy="92" r="8" fill="#e8b33d"/>
+  <circle cx="160" cy="92" r="8" fill="#5f8a6b"/>
+  <text x="196" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#a89a83">weapon111@github: ~/profile</text>
+  <text x="104" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#ff8a5c">$ whoami</text>
+  <text x="104" y="226" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="64" font-weight="800" fill="#f4efe6">Hi, I'm <tspan fill="#ff5a26">weapon111</tspan></text>
+  <text x="106" y="272" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="25" fill="#cfc4ae">Building agent plugins, Android apps &amp; web experiments</text>
+  <rect x="104" y="286" width="13" height="24" fill="#ff5a26">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
-
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
-    <rect x="842" y="238" width="104" height="36" rx="18" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.55"/>
-    <text x="866" y="261" fill="#bae6fd">AI AGENTS</text>
-    <rect x="960" y="238" width="132" height="36" rx="18" fill="#a855f7" fill-opacity="0.16" stroke="#c084fc" stroke-opacity="0.55"/>
-    <text x="982" y="261" fill="#e9d5ff">AUTOMATION</text>
+    <g transform="rotate(-2 894 256)">
+      <rect x="842" y="238" width="104" height="36" fill="#f4efe6"/>
+      <text x="866" y="261" fill="#14110d" font-weight="700">AI AGENTS</text>
+    </g>
+    <g transform="rotate(1.5 1026 256)">
+      <rect x="960" y="238" width="132" height="36" fill="#ff5a26"/>
+      <text x="982" y="261" fill="#14110d" font-weight="700">AUTOMATION</text>
+    </g>
   </g>
 </svg>
