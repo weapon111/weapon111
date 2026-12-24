@@ -78,14 +78,13 @@ def stack(langs):
     for i, name in enumerate(langs):
         w = natural[i] + extra
         chips += f'''<g>
-    <rect x="{x:.0f}" y="76" width="{w:.0f}" height="52" rx="26" fill="{tints[i % len(tints)]}" stroke="{colors[i % len(colors)]}" stroke-width="2"/>
-    <text x="{x+w/2:.0f}" y="110" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">{esc(name)}</text></g>'''
+    <rect x="{x:.0f}" y="32" width="{w:.0f}" height="52" rx="26" fill="{tints[i % len(tints)]}" stroke="{colors[i % len(colors)]}" stroke-width="2"/>
+    <text x="{x+w/2:.0f}" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">{esc(name)}</text></g>'''
         x += w + 16
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-label="技术栈">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-label="技术栈">
   <defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#c3d0d8"/></pattern></defs>
-  <rect width="1000" height="168" fill="#ffffff"/>
-  <rect width="1000" height="168" fill="url(#g)"/>
-  <text x="48" y="52" font-family="ui-monospace,Menlo,monospace" font-size="24" fill="#256653">$ stack --tools</text>
+  <rect width="1000" height="116" fill="#ffffff"/>
+  <rect width="1000" height="116" fill="url(#g)"/>
 {chips}
 </svg>
 '''

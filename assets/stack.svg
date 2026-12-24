@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-label="技术栈">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-label="技术栈">
   <defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#c3d0d8"/></pattern></defs>
-  <rect width="1000" height="168" fill="#ffffff"/>
-  <rect width="1000" height="168" fill="url(#g)"/>
-  <text x="48" y="52" font-family="ui-monospace,Menlo,monospace" font-size="24" fill="#256653">$ stack --tools</text>
+  <rect width="1000" height="116" fill="#ffffff"/>
+  <rect width="1000" height="116" fill="url(#g)"/>
 <g>
-    <rect x="48" y="76" width="242" height="52" rx="26" fill="#e8eef3" stroke="#3d5a73" stroke-width="2"/>
-    <text x="169" y="110" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">TypeScript</text></g><g>
-    <rect x="306" y="76" width="242" height="52" rx="26" fill="#e7f0ec" stroke="#256653" stroke-width="2"/>
-    <text x="427" y="110" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">JavaScript</text></g><g>
-    <rect x="564" y="76" width="186" height="52" rx="26" fill="#faf1dc" stroke="#b98a1f" stroke-width="2"/>
-    <text x="657" y="110" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">Kotlin</text></g><g>
-    <rect x="766" y="76" width="186" height="52" rx="26" fill="#e3edf5" stroke="#2f6690" stroke-width="2"/>
-    <text x="859" y="110" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">Python</text></g>
+    <rect x="48" y="32" width="242" height="52" rx="26" fill="#e8eef3" stroke="#3d5a73" stroke-width="2"/>
+    <text x="169" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">TypeScript</text></g><g>
+    <rect x="306" y="32" width="242" height="52" rx="26" fill="#e7f0ec" stroke="#256653" stroke-width="2"/>
+    <text x="427" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">JavaScript</text></g><g>
+    <rect x="564" y="32" width="186" height="52" rx="26" fill="#faf1dc" stroke="#b98a1f" stroke-width="2"/>
+    <text x="657" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">Kotlin</text></g><g>
+    <rect x="766" y="32" width="186" height="52" rx="26" fill="#e3edf5" stroke="#2f6690" stroke-width="2"/>
+    <text x="859" y="66" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="#1f2933">Python</text></g>
 </svg>
