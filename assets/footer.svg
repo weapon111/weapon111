@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="Ideas are cheap. Working prototypes are where the fun begins.">
   <defs><pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#c3d0d8"/></pattern></defs>
   <rect width="1000" height="84" fill="#ffffff"/><rect width="1000" height="84" fill="url(#d)"/>
-  <polygon points="126,30 106,52 118,52 112,64 134,40 121,40" fill="#a64b2a"/><polygon points="886,30 866,52 878,52 872,64 894,40 881,40" fill="#256653"/>
-  <text x="180" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#5f6b76">Ideas are cheap.</text><text x="368" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#a64b2a">Working prototypes</text><text x="582" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#5f6b76">are where the fun begins.</text>
+  <polygon points="126,30 106,52 118,52 112,64 134,40 121,40" fill="#2f6690"/><polygon points="886,30 866,52 878,52 872,64 894,40 881,40" fill="#256653"/>
+  <text x="180" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#5f6b76">Ideas are cheap.</text><text x="368" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#2f6690">Working prototypes</text><text x="582" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#5f6b76">are where the fun begins.</text>
 </svg>

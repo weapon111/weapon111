@@ -7,7 +7,7 @@ import html, json, os, pathlib, urllib.request
 
 USER = "weapon111"
 # White journal palette: snow-white dot paper, pine / slate / mustard
-# with brick accents and khaki tape (steadier, less pastel).
+# with steel-blue accents and khaki tape (steadier, less pastel).
 FEATURED = [
     ("dsh-delete-conversation", "插件工具", "#3d5a73", -1.2, False),
     ("beui-demo", "移动端", "#256653", -0.6, True),
@@ -67,8 +67,8 @@ def card(name, cat, color, rot, delay, repo, paper=False):
 '''
 
 def stack(langs):
-    colors = ["#3d5a73", "#256653", "#b98a1f", "#a64b2a", "#3d5a73", "#256653"]
-    tints = ["#e8eef3", "#e7f0ec", "#faf1dc", "#f6e8e1", "#e8eef3", "#e7f0ec"]
+    colors = ["#3d5a73", "#256653", "#b98a1f", "#2f6690", "#3d5a73", "#256653"]
+    tints = ["#e8eef3", "#e7f0ec", "#faf1dc", "#e3edf5", "#e8eef3", "#e7f0ec"]
     langs = langs[:6]
     # Stretch chips to fill the full 1000-wide canvas (48px margins, 16px gaps)
     natural = [48 + len(name) * 14 for name in langs]
