@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="Ideas are cheap. Working prototypes are where the fun begins.">
-  <defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#f4efe6" stroke-opacity="0.05"/></pattern></defs>
-  <rect width="1000" height="84" fill="#14110d"/><rect width="1000" height="84" fill="url(#g)"/>
-  <text x="500" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" fill="#a89a83">Ideas are cheap. <tspan fill="#ff8a5c">Working prototypes</tspan> are where the fun begins.</text>
+  <defs><pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#cfe3d8"/></pattern></defs>
+  <rect width="1000" height="84" fill="#ffffff"/><rect width="1000" height="84" fill="url(#d)"/>
+  <path d="M120 51.9 C104.6 42 112.3 31 120 39.25 C127.7 31 135.4 42 120 51.9 Z" fill="#f7a8b8"/><path d="M880 51.9 C864.6 42 872.3 31 880 39.25 C887.7 31 895.4 42 880 51.9 Z" fill="#7fc8a9"/>
+  <text x="180" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#6b6f66">Ideas are cheap.</text><text x="368" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700" fill="#c95d7b">Working prototypes</text><text x="582" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" fill="#6b6f66">are where the fun begins.</text>
 </svg>
